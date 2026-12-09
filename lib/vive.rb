@@ -125,7 +125,7 @@ module Vive
         request = Net::HTTP::Post.new(uri)
         request["Authorization"] = "Bearer #{@api_key}"
         request["Content-Type"] = "application/json"
-        request["User-Agent"] = "vive-ruby/1.0"
+        request["User-Agent"] = "vive-ruby/1.1"
         request["Idempotency-Key"] = idempotency_key if idempotency_key
         request.body = JSON.generate(body)
 
