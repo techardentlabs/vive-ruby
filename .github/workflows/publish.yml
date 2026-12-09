@@ -20,6 +20,7 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.3"
+          bundler-cache: true
 
       # Loading the gem from the built artifact, not the source tree, is what catches a
       # gemspec whose files list omits something the library requires at runtime.
@@ -38,3 +39,5 @@ jobs:
           '
 
       - uses: rubygems/release-gem@v1
+        with:
+          owner: ${{ vars.RUBYGEMS_OWNER_ID }}
