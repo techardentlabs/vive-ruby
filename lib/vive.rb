@@ -5,9 +5,9 @@ require "net/http"
 require "openssl"
 require "uri"
 
-# Official Ruby client for the Vive messaging API.
+# Official Ruby client for the RoutMe messaging API.
 module Vive
-  DEFAULT_BASE_URL = "https://app.getvive.ai"
+  DEFAULT_BASE_URL = "https://api.routme.io"
 
   # Every non-2xx response from the API.
   class Error < StandardError
